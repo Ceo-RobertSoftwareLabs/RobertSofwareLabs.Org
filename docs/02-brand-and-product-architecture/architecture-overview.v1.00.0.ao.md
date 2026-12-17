@@ -29,7 +29,7 @@ This document provides a high-level visual reference for the organizational, pla
 - A visual relationship does not establish ownership, runtime dependency, or implementation.
 
 ## Related governance
-- [Domain Registry](../03-governance/DR%E2%80%94 0000_Domain_Registry.v1.00.0.dr.md)
+- [Domain Registry](../03-governance/DR%E2%80%940000_Domain_Registry.v1.00.0.dr.md)
 - [Knowledge Governance](../03-governance/knowledge-governance.v1.00.0.kg.md)
 
 ## Document history
