@@ -90,7 +90,7 @@ Domain Registry (DR)
 
 The Domain Registry establishes the official identity and organizational boundaries of registered domains.
 
-Canonical Document: DR—0000_Domain_Registry.v1.00.0.dr.md
+Canonical Document: [DR-0000 — Domain Registry](./docs/03-governance/DR%E2%80%940000_Domain_Registry.v1.00.0.dr.md)
 
 It defines domain identifiers, ownership, scope, responsibilities, dependencies, relationships, and lifecycle status.
 
