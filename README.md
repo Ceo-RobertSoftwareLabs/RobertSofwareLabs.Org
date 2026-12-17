@@ -204,3 +204,16 @@ Robert Software Labs, Inc.
 Human First. Privacy by Default. Technology Adapter.
 
 Everything we build begins with people, respects privacy, and adapts to human needs.
+
+## Canonical architecture and institutional knowledge
+
+This repository is also the institutional knowledge reference for future, authorized consumers, including iRiel and PRSL-AI Agent. It provides documented organizational and architectural context; it is not itself an AI memory service, runtime, or live synchronization mechanism.
+
+- [Institutional Architecture Overview](docs/02-brand-and-product-architecture/architecture-overview.v1.00.0.ao.md)
+- [Architecture Diagram (SVG)](assets/architecture/robert-software-labs-architecture-overview.svg)
+- [ADP-0001 — Documentation Standard](docs/03-governance/ADP-0001%E2%80%94Documentation_Standard.v1.00.0.ds.md)
+- [ADP-0002 — Canonical Naming Standard](docs/03-governance/ADP-0002%E2%80%94Canonical_Naming_Standard.v1.00.0.ns.md)
+- [ADP-0003 — Canonical Versioning Standard](docs/03-governance/ADP-0003%E2%80%94Canonical_Versioning_Standard.v1.00.0.vs.md)
+- [Knowledge Governance](docs/03-governance/knowledge-governance.v1.00.0.kg.md)
+
+Knowledge consumers must preserve source provenance, document status, version, and domain boundaries. Proposed material must not be presented as an established policy or implemented capability.
