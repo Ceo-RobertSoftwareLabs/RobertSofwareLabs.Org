@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Robert Software Labs institutional and technology architecture</title>
+<desc id="desc">Organization and governance at the top; PRSL-AI Ecosystem and iRiel Software System as distinct foundational technology domains; Agent PRSL-AI, iApps, and i.F.Ms shown as related experiences and components whose exact placement remains subject to canonical specifications; engagement audiences across the bottom.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080B09"/><stop offset="1" stop-color="#142319"/></linearGradient><linearGradient id="emerald" x2="1"><stop stop-color="#668C45"/><stop offset="1" stop-color="#A5CE7C"/></linearGradient></defs>
+<rect width="1440" height="900" rx="28" fill="url(#bg)"/>
+<g fill="#EEF2ED" font-family="Inter,Arial,sans-serif">
+<text x="80" y="76" font-size="18" letter-spacing="4" fill="#A5CE7C">INSTITUTIONAL ARCHITECTURE</text>
+<text x="80" y="125" font-size="42" font-weight="700">Robert Software Labs, Inc.</text>
+<text x="80" y="160" font-size="18" fill="#C8CECA">Human First · Privacy by Default · Technology Adapter</text>
+</g>
+<g stroke="#668C45" stroke-width="2" fill="none" opacity=".9"><path d="M720 250V290M720 450V490M720 650V700"/><path d="M360 390V420H1080V390"/></g>
+<g font-family="Inter,Arial,sans-serif">
+<rect x="300" y="195" width="840" height="95" rx="18" fill="#142319" stroke="#668C45" stroke-width="2"/>
+<text x="720" y="235" text-anchor="middle" fill="#A5CE7C" font-size="16" letter-spacing="2">ORGANIZATION &amp; GOVERNANCE</text>
+<text x="720" y="267" text-anchor="middle" fill="#EEF2ED" font-size="25" font-weight="700">RSL · Standards · ADP Policies · Domain Registry</text>
+<rect x="80" y="310" width="610" height="140" rx="18" fill="#101A13" stroke="#668C45" stroke-width="2"/>
+<text x="385" y="350" text-anchor="middle" fill="#A5CE7C" font-size="16" letter-spacing="2">TECHNOLOGY ECOSYSTEM</text>
+<text x="385" y="386" text-anchor="middle" fill="#EEF2ED" font-size="27" font-weight="700">PRSL-AI Ecosystem</text>
+<text x="385" y="418" text-anchor="middle" fill="#C8CECA" font-size="16">Platform · Shared capabilities · Integrations</text>
+<rect x="750" y="310" width="610" height="140" rx="18" fill="#101A13" stroke="#668C45" stroke-width="2"/>
+<text x="1055" y="350" text-anchor="middle" fill="#A5CE7C" font-size="16" letter-spacing="2">SOFTWARE SYSTEM</text>
+<text x="1055" y="386" text-anchor="middle" fill="#EEF2ED" font-size="27" font-weight="700">iRiel Software System</text>
+<text x="1055" y="418" text-anchor="middle" fill="#C8CECA" font-size="16">Personal Intelligence Environment</text>
+<rect x="80" y="500" width="1280" height="150" rx="18" fill="#0D130F" stroke="#668C45" stroke-width="1.5"/>
+<text x="720" y="535" text-anchor="middle" fill="#A5CE7C" font-size="15" letter-spacing="2">RELATED EXPERIENCES &amp; ARCHITECTURAL COMPONENTS</text>
+<g fill="#EEF2ED" font-size="21" font-weight="600" text-anchor="middle">
+<rect x="115" y="560" width="350" height="62" rx="12" fill="#1A2A1D"/><text x="290" y="599">Agent PRSL-AI</text>
+<rect x="545" y="560" width="350" height="62" rx="12" fill="#1A2A1D"/><text x="720" y="599">iApps</text>
+<rect x="975" y="560" width="350" height="62" rx="12" fill="#1A2A1D"/><text x="1150" y="599">i.F.Ms</text></g>
+<text x="720" y="678" text-anchor="middle" fill="#C8CECA" font-size="14">Placement and relationships remain subject to their canonical specifications.</text>
+<rect x="80" y="720" width="1280" height="105" rx="18" fill="#142319" stroke="#668C45"/>
+<text x="720" y="758" text-anchor="middle" fill="#A5CE7C" font-size="15" letter-spacing="2">ENGAGEMENT DOMAINS</text>
+<text x="720" y="795" text-anchor="middle" fill="#EEF2ED" font-size="21">Feedback · Public · Developers · Enterprise</text>
+</g></svg>
